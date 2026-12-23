@@ -5,348 +5,410 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Muhammed Anas | Aspiring DevOps Engineer</title>
+    <title>Muhammed Anas | DevOps Engineer</title>
 
-    <meta name="description"
-          content="Portfolio of Anas, an aspiring DevOps Engineer and BSc Computer Science graduate.">
+    <meta name="description" content="Muhammed Anas - Computer Science Graduate and aspiring DevOps Engineer learning Docker, Nginx and Cloud Technologies.">
 
     <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-          rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <nav class="navbar container">
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">ANAS<span>.</span></a>
 
-            <a href="#" class="logo">MUHAMMED ANAS<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+        <a href="#contact" class="nav-btn">Let's Talk</a>
 
-            <a href="#contact" class="nav-button">Let's Connect</a>
-
-        </nav>
-    </header>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+            <i data-lucide="menu"></i>
+        </button>
+    </nav>
+</header>
 
 
-    <!-- Hero Section -->
-    <section id="home" class="hero container">
+<!-- HERO SECTION -->
+<section class="hero" id="home">
 
-        <div class="hero-content">
+    <div class="hero-content">
 
-            <p class="intro">HELLO, I'M ANAS 👋</p>
-
-            <h1>
-                Aspiring <span>DevOps Engineer</span>
-            </h1>
-
-            <h2>
-                Building my journey in Cloud,
-                Automation & DevOps.
-            </h2>
-
-            <p class="hero-description">
-                I am a BSc Computer Science graduate currently
-                pursuing DevOps training at Zoople Technologies.
-                Passionate about Linux, Docker, cloud computing,
-                automation and modern software deployment.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects" class="primary-button">
-                    View My Projects
-                </a>
-
-                <a href="#contact" class="secondary-button">
-                    Contact Me
-                </a>
-
-            </div>
-
-            <div class="social-links">
-                <a href="https://github.com/YOUR_USERNAME"
-                   target="_blank">GitHub</a>
-
-                <a href="https://www.linkedin.com/in/YOUR_USERNAME"
-                   target="_blank">LinkedIn</a>
-            </div>
-
+        <div class="available">
+            <span class="pulse"></span>
+            Exploring DevOps Opportunities
         </div>
 
-        <div class="hero-card">
+        <p class="intro">HELLO, I'M</p>
 
-            <div class="terminal">
+        <h1>Muhammed <span>Anas</span></h1>
 
-                <div class="terminal-header">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
+        <h2>
+            I'm an <span id="typing"></span>
+        </h2>
 
-                <div class="terminal-body">
-                    <p><span class="green">$</span> whoami</p>
-                    <p class="output">Muhammed Anas</p>
+        <p class="hero-description">
+            Computer Science Graduate passionate about technology,
+            automation and cloud computing.
 
-                    <p><span class="green">$</span> role</p>
-                    <p class="output">Aspiring DevOps Engineer</p>
+            Currently pursuing DevOps training at Zoople Technologies
+            and exploring Docker, Nginx and modern deployment practices.
+        </p>
 
-                    <p><span class="green">$</span> education</p>
-                    <p class="output">BSc Computer Science</p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary">
+                Explore Projects
+                <i data-lucide="arrow-up-right"></i>
+            </a>
 
-                    <p><span class="green">$</span> learning</p>
-                    <p class="output">Docker | Linux | DevOps</p>
+            <a href="#contact" class="btn secondary">
+                Contact Me
+            </a>
+        </div>
 
-                    <p><span class="green">$</span> status</p>
-                    <p class="success">Building. Learning. Growing.</p>
-                </div>
+        <div class="social">
+            <a href="https://github.com/" target="_blank" aria-label="GitHub">
+                <i data-lucide="github"></i>
+            </a>
 
+            <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+                <i data-lucide="linkedin"></i>
+            </a>
+        </div>
+
+    </div>
+
+
+    <div class="hero-visual">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="profile-card">
+            <div class="profile-icon">
+                <i data-lucide="user-round"></i>
             </div>
 
+            <h3>Muhammed Anas</h3>
+            <p>Aspiring DevOps Engineer</p>
+
+            <div class="profile-status">
+                <span></span> Learning & Building
+            </div>
         </div>
 
-    </section>
-
-
-    <!-- About Section -->
-    <section id="about" class="section container">
-
-        <div class="section-heading">
-            <p>GET TO KNOW ME</p>
-            <h2>About <span>Me</span></h2>
+        <div class="floating-box box-one">
+            <i data-lucide="container"></i>
+            Docker
         </div>
 
-        <div class="about-content">
+        <div class="floating-box box-two">
+            <i data-lucide="server"></i>
+            Nginx
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="section about" id="about">
+
+    <div class="section-heading">
+        <p>INTRODUCTION</p>
+        <h2>About <span>Me</span></h2>
+    </div>
+
+    <div class="about-wrapper">
+
+        <div class="about-text">
+            <h3>Turning curiosity into technical skills.</h3>
 
             <p>
-                My name is Anas, and I am a BSc Computer Science
-                graduate from Assabah Arts and Science College.
-
-                I am currently pursuing a DevOps course at
-                Zoople Technologies to develop my technical
-                knowledge and practical skills in DevOps
-                engineering.
+                I'm Muhammed Anas, a Computer Science graduate
+                with a strong interest in DevOps, cloud computing
+                and infrastructure technologies.
             </p>
 
             <p>
-                I am interested in Linux administration,
-                containerization, cloud technologies,
-                CI/CD pipelines and infrastructure automation.
-
-                My goal is to become a skilled DevOps Engineer
-                and contribute to building reliable,
-                scalable and efficient software systems.
+                Currently, I'm pursuing a DevOps course at
+                Zoople Technologies, where I'm developing my
+                knowledge of Linux, Docker, Nginx and deployment
+                technologies.
             </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- Skills Section -->
-    <section id="skills" class="section skills-section">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <p>MY TECHNICAL JOURNEY</p>
-                <h2>Technical <span>Skills</span></h2>
-            </div>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <h3>Linux</h3>
-                    <p>Linux fundamentals and command-line operations.</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Docker</h3>
-                    <p>Learning containerization and Docker deployment.</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Git & GitHub</h3>
-                    <p>Version control and source code management.</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Nginx</h3>
-                    <p>Learning web server configuration and hosting.</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Networking</h3>
-                    <p>Understanding networking fundamentals.</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Cloud Computing</h3>
-                    <p>Exploring cloud infrastructure and services.</p>
-                </div>
-
-            </div>
-
-            <p class="skills-note">
-                Currently developing these skills through
-                coursework and hands-on practice.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- Projects Section -->
-    <section id="projects" class="section container">
-
-        <div class="section-heading">
-            <p>MY WORK</p>
-            <h2>Featured <span>Projects</span></h2>
-        </div>
-
-        <div class="projects-grid">
-
-            <div class="project-card">
-
-                <div class="project-icon">🐳</div>
-
-                <h3>Dockerized Portfolio Website</h3>
-
-                <p>
-                    A personal portfolio website built using
-                    HTML and CSS, hosted using Nginx and
-                    containerized with Docker.
-                </p>
-
-                <div class="tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>Docker</span>
-                    <span>Nginx</span>
-                </div>
-
-                <a href="https://github.com/YOUR_USERNAME"
-                   target="_blank">
-                    View on GitHub →
-                </a>
-
-            </div>
-
-            <div class="project-card">
-
-                <div class="project-icon">⚙️</div>
-
-                <h3>Upcoming DevOps Project</h3>
-
-                <p>
-                    More hands-on projects involving Linux,
-                    automation, CI/CD and cloud technologies
-                    will be added here.
-                </p>
-
-                <div class="tags">
-                    <span>DevOps</span>
-                    <span>Automation</span>
-                    <span>Cloud</span>
-                </div>
-
-                <a href="#contact">Coming Soon →</a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Education Section -->
-    <section id="education" class="section skills-section">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <p>MY BACKGROUND</p>
-                <h2>Education & <span>Training</span></h2>
-            </div>
-
-            <div class="education-card">
-
-                <h3>Bachelor of Science – Computer Science</h3>
-
-                <p>Assabah Arts and Science College</p>
-
-                <span>Graduate</span>
-
-            </div>
-
-            <div class="education-card">
-
-                <h3>DevOps Training</h3>
-
-                <p>Zoople Technologies</p>
-
-                <span>Currently Pursuing</span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Contact Section -->
-    <section id="contact" class="section container">
-
-        <div class="section-heading">
-            <p>GET IN TOUCH</p>
-            <h2>Let's <span>Connect</span></h2>
-        </div>
-
-        <div class="contact-content">
 
             <p>
-                I am always interested in connecting with
-                professionals, learning from experienced
-                engineers and exploring opportunities
-                in the DevOps and Cloud domain.
+                I enjoy learning new technologies, solving problems
+                and building practical projects that help me grow
+                as a technology professional.
+            </p>
+        </div>
+
+        <div class="about-details">
+
+            <div class="detail-card">
+                <i data-lucide="graduation-cap"></i>
+                <div>
+                    <h4>Education</h4>
+                    <p>Computer Science Graduate</p>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <i data-lucide="book-open"></i>
+                <div>
+                    <h4>Current Training</h4>
+                    <p>DevOps - Zoople Technologies</p>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <i data-lucide="target"></i>
+                <div>
+                    <h4>Career Goal</h4>
+                    <p>Aspiring DevOps Engineer</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section class="section skills" id="skills">
+
+    <div class="section-heading">
+        <p>MY TECH STACK</p>
+        <h2>Technical <span>Skills</span></h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <i data-lucide="terminal"></i>
+            <h3>Linux</h3>
+            <p>Operating System</p>
+        </div>
+
+        <div class="skill-card">
+            <i data-lucide="container"></i>
+            <h3>Docker</h3>
+            <p>Containerization</p>
+        </div>
+
+        <div class="skill-card">
+            <i data-lucide="server"></i>
+            <h3>Nginx</h3>
+            <p>Web Server</p>
+        </div>
+
+        <div class="skill-card">
+            <i data-lucide="git-branch"></i>
+            <h3>Git & GitHub</h3>
+            <p>Version Control</p>
+        </div>
+
+        <div class="skill-card">
+            <i data-lucide="cloud"></i>
+            <h3>AWS</h3>
+            <p>Cloud Computing</p>
+        </div>
+
+        <div class="skill-card">
+            <i data-lucide="code"></i>
+            <h3>HTML / CSS / JS</h3>
+            <p>Web Development</p>
+        </div>
+
+    </div>
+
+    <p class="skill-note">
+        Skills displayed should reflect your actual knowledge and current learning progress.
+    </p>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section class="section projects" id="projects">
+
+    <div class="section-heading">
+        <p>WHAT I'VE BEEN BUILDING</p>
+        <h2>My <span>Projects</span></h2>
+    </div>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+
+            <div class="project-icon">
+                <i data-lucide="container"></i>
+            </div>
+
+            <span class="project-label">DEVOPS PROJECT</span>
+
+            <h3>Portfolio Deployment Using Docker & Nginx</h3>
+
+            <p>
+                Built a personal portfolio website using HTML,
+                CSS and JavaScript. Containerized the application
+                using Docker and used Nginx to serve the website.
             </p>
 
-            <a href="mailto:YOUR_EMAIL@gmail.com"
-               class="primary-button">
-                Send Me an Email
+            <div class="tags">
+                <span>Docker</span>
+                <span>Nginx</span>
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+
+            <a href="https://github.com/" target="_blank" class="project-link">
+                GitHub Repository
+                <i data-lucide="arrow-up-right"></i>
             </a>
 
         </div>
 
-    </section>
+
+        <div class="project-card">
+
+            <div class="project-icon">
+                <i data-lucide="monitor"></i>
+            </div>
+
+            <span class="project-label">WEB DEVELOPMENT</span>
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                Designed and developed a responsive personal
+                portfolio to showcase my background, technical
+                skills, projects and career interests.
+            </p>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="#home" class="project-link">
+                View Website
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+</section>
 
 
-    <!-- Footer -->
-    <footer>
+<!-- EDUCATION SECTION -->
+<section class="section education" id="education">
 
-        <p>
-            © 2026 Muhammed Anas. Built with HTML, CSS & Docker.
-        </p>
+    <div class="section-heading">
+        <p>MY JOURNEY</p>
+        <h2>Education & <span>Training</span></h2>
+    </div>
 
-        <p>Aspiring DevOps Engineer 🚀</p>
+    <div class="timeline">
 
-    </footer>
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
 
-    <script src="script.js"></script>
+            <div class="timeline-content">
+                <span>Currently Pursuing</span>
+                <h3>DevOps Training</h3>
+                <h4>Zoople Technologies</h4>
+                <p>
+                    Learning DevOps concepts, Linux, Docker,
+                    Nginx, cloud technologies and deployment.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+                <span>Completed</span>
+                <h3>Computer Science Graduation</h3>
+                <h4>Computer Science</h4>
+                <p>
+                    Completed graduation in Computer Science
+                    and developed a foundation in computing
+                    and technology.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="section contact" id="contact">
+
+    <div class="section-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Let's <span>Connect</span></h2>
+    </div>
+
+    <p class="contact-description">
+        I'm always interested in learning, connecting with
+        technology enthusiasts and exploring new opportunities.
+        Feel free to reach out!
+    </p>
+
+    <a href="mailto:yourmail@example.com" class="contact-email">
+        <i data-lucide="mail"></i>
+        yourmail@example.com
+    </a>
+
+    <div class="contact-social">
+        <a href="https://github.com/" target="_blank">
+            <i data-lucide="github"></i>
+        </a>
+
+        <a href="https://linkedin.com/" target="_blank">
+            <i data-lucide="linkedin"></i>
+        </a>
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <a href="#home" class="logo">ANAS<span>.</span></a>
+
+    <p>
+        Designed & Built by Muhammed Anas
+    </p>
+
+    <p class="copyright">
+        © <span id="year"></span> Muhammed Anas. All Rights Reserved.
+    </p>
+</footer>
+
+
+<script src="script.js"></script>
 
 </body>
 </html>
