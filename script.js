@@ -1,11 +1,6 @@
 
-const button = document.getElementById('action-btn');
-const statusText = document.getElementById('status-text');
+document.addEventListener("DOMContentLoaded", function () {
 
-let count = 0;
+    console.log("Welcome to Anas's Portfolio!");
 
-button.addEventListener('click', () => {
-  count++;
-  button.textContent = `Click Me (${count})`;
-  statusText.textContent = `Button clicked ${count} ${count === 1 ? 'time' : 'times'}!`;
 });
